@@ -1,15 +1,10 @@
 # Redline's Valheim Modpack
 
-Redline's updated modpack, supports the Ashlands update.
+Redline's updated modpack, supports the Deep North update.
 
-## Optimal configuration
+**Note**: This modpack contains mods both from Hexium and Thunderstore.
 
-`BepInEx/config/ishid4.mods.betterarchery.cfg`:
-- Change location of inventory quiver slot: `{"x":635.0,"y":-25.0}`
+## Installation
 
-`BepInEx/config/randyknapp.mods.equipmentandquickslots.cfg`:
-- Quick slot hotkey 1: `z`
-- Quick slot hotkey 2: `x` (also reset your ingame keybind)
-- Quick slot hotkey 3: `c`
-- Quick Slots Anchor: `LowerRight`
-- Quick Slots Position: `{"x":-256.0,"y":150.0}`
+1. Download the latest version of the [Gale mod manager](https://hexium.gg/mod-manager)
+2. Install RedlineModpack from Gale
