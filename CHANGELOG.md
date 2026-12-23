@@ -1,3 +1,9 @@
+## [2.0.1] - 2026-12-23
+
+### Removed
+
+- `Azumatt-FastLink` (hexium)
+
 ## [2.0.0] - 2026-12-23
 
 Moved to Hexium and restart modpack from scratch.
