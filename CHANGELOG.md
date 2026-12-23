@@ -1,3 +1,49 @@
+## [2.0.0] - 2026-12-23
+
+Moved to Hexium and restart modpack from scratch.
+
+### Added
+
+#### Quality of life
+
+- `Advize-PlantEasily` (thunderstore)
+- `Azumatt-AzuCraftyBoxes` (hexium)
+- `Azumatt-AzuWorkbenchTweaks` (hexium)
+- `Azumatt-Build_Camera_Custom_Hammers_Edition` (hexium)
+- `Azumatt-CurrencyPocket` (hexium)
+- `Azumatt-FastLink` (hexium)
+- `Azumatt-Recycle_N_Reclaim` (hexium)
+- `Azumatt-Unshamed` (hexium)
+- `Digitalroot-Digitalroots_Slope_Combat_Assistance` (thunderstore)
+- `ishid4-BetterArchery` (thunderstore)
+- `jg224-TrulySmoothLadders-0.5.9` (hexium)
+- `RandyKnapp-EquipmentAndQuickSlots-3.2.3` (thunderstore)
+
+#### Custom skills
+
+- `Smoothbrain-Blacksmithing` (hexium)
+- `Smoothbrain-Building` (hexium)
+- `Smoothbrain-Exploration` (hexium)
+- `Smoothbrain-Evasion` (hexium)
+- `Smoothbrain-Mining` (hexium)
+- `Smoothbrain-PackHorse` (hexium)
+- `Smoothbrain-Ranching` (hexium)
+- `Smoothbrain-Sailing` (hexium)
+- `Smoothbrain-Tenacity` (hexium)
+
+#### UI
+
+- `RandyKnapp-Auga` (thunderstore)
+
+#### Misc
+
+- `Advize-PlantEverything` (thunderstore)
+- `RandyKnapp-EpicLoot` (thunderstore)
+
+### Removed
+
+- Removed every old mod to restart from scratch for the Deep North update (1.0+)
+
 ## 1.2.5
 
 - Removed `FloatingItems`, breaks in Ashlands waters
