@@ -1,3 +1,9 @@
+## [2.0.2] - 2026-12-23
+
+### Added
+
+- `Allifreyr-AutoServerPassword` (thunderstore)
+
 ## [2.0.1] - 2026-12-23
 
 ### Removed

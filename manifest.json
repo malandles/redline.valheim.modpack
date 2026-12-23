@@ -1,6 +1,6 @@
 {
     "name": "RedlineModpack",
-    "version_number": "2.0.1",
+    "version_number": "2.0.2",
     "website_url": "https://github.com/malandles/redline.valheim.modpack",
     "description": "Valheim modpack for the private server Redline, Deep North update.",
     "dependencies": [
@@ -27,6 +27,7 @@
 
         "Advize-PlantEasily-2.3.1",
         "Advize-PlantEverything-1.21.4",
+        "Allifreyr-AutoServerPassword-1.0.2",
         "Digitalroot-Digitalroots_Slope_Combat_Assistance-2.0.30",
         "ishid4-BetterArchery-2.0.5",
         "RandyKnapp-Auga-1.4.4",
