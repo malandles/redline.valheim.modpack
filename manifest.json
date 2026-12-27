@@ -1,6 +1,6 @@
 {
     "name": "RedlineModpack",
-    "version_number": "2.0.2",
+    "version_number": "2.0.3",
     "website_url": "https://github.com/malandles/redline.valheim.modpack",
     "description": "Valheim modpack for the private server Redline, Deep North update.",
     "dependencies": [
@@ -30,6 +30,8 @@
         "Allifreyr-AutoServerPassword-1.0.2",
         "Digitalroot-Digitalroots_Slope_Combat_Assistance-2.0.30",
         "ishid4-BetterArchery-2.0.5",
+        "Iteravio-PickUpTames-1.0.0",
+        "ModdedWolf-Beeswax-1.0.5",
         "RandyKnapp-Auga-1.4.4",
         "RandyKnapp-EpicLoot-0.16.3",
         "RandyKnapp-EquipmentAndQuickSlots-3.2.3"
