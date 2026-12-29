@@ -1,9 +1,42 @@
+## [2.1.2] - 2026-12-28
+
+### Added
+
+- `Ivvty-FarLands` (hexium)
+- `Marlthon-OdinShip` (hexium)
+
+### Removed
+
+- `zolantris-ValheimRAFT` (thunderstore)
+
+## [2.1.1] - 2026-12-27
+
+### Added
+
+- `MSchmoecker-MultiUserChest` (thunderstore)
+
+## [2.1.0] - 2026-12-27
+
+### Added
+
+- `zolantris-ValheimRAFT` (thunderstore)
+
+### Removed
+
+- `RandyKnapp-Auga` (thunderstore)
+
+## [2.0.4] - 2026-12-27
+
+### Added
+
+- `SimplifyDave-BetterNetworking_Valheim` (thunderstore)
+
 ## [2.0.3] - 2026-12-27
 
 ### Added
 
-- `Iteravio-PickUpTames` (either),
-- `ModdedWolf-Beeswax` (thunderstore),
+- `Iteravio-PickUpTames` (either)
+- `ModdedWolf-Beeswax` (thunderstore)
 
 ## [2.0.2] - 2026-12-23
 

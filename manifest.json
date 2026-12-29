@@ -1,6 +1,6 @@
 {
     "name": "RedlineModpack",
-    "version_number": "2.0.3",
+    "version_number": "2.1.2",
     "website_url": "https://github.com/malandles/redline.valheim.modpack",
     "description": "Valheim modpack for the private server Redline, Deep North update.",
     "dependencies": [
@@ -14,7 +14,9 @@
         "Azumatt-CurrencyPocket-1.0.15",
         "Azumatt-Recycle_N_Reclaim-1.4.5",
         "Azumatt-Unshamed-1.0.9",
+        "Ivvty-FarLands-1.8.1",
         "jg224-TrulySmoothLadders-0.5.9",
+        "Marlthon-OdinShip-0.8.8",
         "Smoothbrain-Blacksmithing-1.3.6",
         "Smoothbrain-Building-1.2.7",
         "Smoothbrain-Evasion-1.0.5",
@@ -32,8 +34,9 @@
         "ishid4-BetterArchery-2.0.5",
         "Iteravio-PickUpTames-1.0.0",
         "ModdedWolf-Beeswax-1.0.5",
-        "RandyKnapp-Auga-1.4.4",
+        "MSchmoecker-MultiUserChest-0.6.2",
         "RandyKnapp-EpicLoot-0.16.3",
-        "RandyKnapp-EquipmentAndQuickSlots-3.2.3"
+        "RandyKnapp-EquipmentAndQuickSlots-3.2.3",
+        "SimplifyDave-BetterNetworking_Valheim-1.3.2"
     ]
 }
